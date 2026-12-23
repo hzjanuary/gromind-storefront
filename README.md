@@ -2,6 +2,8 @@
 
 **[Mở demo GroMind](https://gromind-storefront-demo.vercel.app/)** · Dữ liệu mẫu, không cần tài khoản, không tạo đơn thật.
 
+![GroMind demo: search without accents, open a product, and add it to the local cart](https://raw.githubusercontent.com/hzjanuary/oss-demo-media/593e7e025c1d79f7da7bd0e322383cdb3ccc3928/gromind/usage.gif)
+
 Ứng dụng demo mua sắm thực phẩm tiếng Việt: danh mục, tìm kiếm có/không dấu, giỏ hàng, yêu thích, tài khoản, đơn hàng và trợ lý công thức Minder. Frontend React/Vite; API Express/MongoDB; Gemini chỉ dùng cho các chức năng công thức được kết nối.
 
 ## Xem giao diện không cần dữ liệu thật
